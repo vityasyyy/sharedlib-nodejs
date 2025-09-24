@@ -9,5 +9,11 @@
   "keywords": [],
   "author": "vityasyyy",
   "license": "Apache-2.0",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "http": "0.0.1-security",
+    "pg": "^8.16.3",
+    "pino": "^9.11.0",
+    "pino-http": "^10.5.0"
+  }
 }
